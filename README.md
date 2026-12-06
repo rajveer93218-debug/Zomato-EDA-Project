@@ -1,5 +1,4 @@
-# Zomato-EDA-Project
-Exploratory Data Analysis of Zomato restaurant data using Python.
+
 # Zomato Exploratory Data Analysis (EDA)
 
 ## 📌 Project Overview
@@ -55,7 +54,3 @@ This project focuses on Exploratory Data Analysis (EDA) of Zomato restaurant dat
 - Business Insight Generation
 - Python Programming
 
-## 👨‍💻 Author
-Rohit Kumar
-
-Aspiring Data Analyst | Python | SQL | Excel | Power BI
